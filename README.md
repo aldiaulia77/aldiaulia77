@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f44,100:1d3f7c&height=200&section=header&text=Aldi%20Aulia%20Ramadhani&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Mahasiswa%20Informatika&descAlignY=60&descSize=18" alt="Banner" width="100%">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=F2A900&center=true&vCenter=true&width=620&lines=Fullstack+Web+Developer;PLC%2C+Factory+I%2FO+%26+IoT;Membangun+sistem+dari+kode+sampai+perangkat+keras" alt="Peran">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f44,100:1d3f7c&height=200&section=header&text=Industrial%20IT%20Engineer&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Informatika%20%C2%B7%20IoT%20%C2%B7%20PLC&descAlignY=60&descSize=18" alt="Banner" width="100%">
 
 <br><br>
 
@@ -57,18 +55,6 @@ Saya mahasiswa Informatika dengan minat utama pada pengembangan aplikasi web ful
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
 
 </div>
-
-## 📌 Proyek unggulan
-
-<div align="center">
-
-<a href="https://github.com/aldiaulia77/gudang">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aldiaulia77&repo=gudang&hide_border=true&bg_color=0b1f44&title_color=f2a900&text_color=ffffff&icon_color=f2a900" alt="Repo GUDANG">
-</a>
-
-</div>
-
-**GUDANG** adalah Sistem Informasi Manajemen Gudang berbasis Laravel 12 dan MySQL. Fiturnya: stok otomatis, tiga level pengguna, persetujuan barang keluar, laporan PDF dan Excel, serta analisis stok (FIFO, Reorder Point, Moving Average).
 
 ## 📊 Statistik GitHub
 

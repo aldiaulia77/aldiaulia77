@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f44,100:1d3f7c&height=200&section=header&text=Aldi%20Aulia%20Ramadhani&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Mahasiswa%20Teknik%20Informatika&descAlignY=60&descSize=18" alt="Banner" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=F2A900&center=true&vCenter=true&width=620&lines=Fullstack+Web+Developer;IoT%2C+HMI+SCADA+%26+PLC;Network+Engineer+%7C+DevOps+%7C+SysAdmin;Membangun+sistem+dari+kode+sampai+perangkat+keras" alt="Peran">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=F2A900&center=true&vCenter=true&width=620&lines=Fullstack+Web+Developer;PLC%2C+Factory+I%2FO+%26+IoT;Membangun+sistem+dari+kode+sampai+perangkat+keras" alt="Peran">
 
 <br><br>
 
@@ -17,6 +17,7 @@
 <img src="https://img.shields.io/badge/SysAdministrator-5b6b85?style=for-the-badge&logo=linux&logoColor=white" alt="SysAdministrator">
 <br>
 <img src="https://img.shields.io/badge/CX--Programmer-d4002a?style=for-the-badge" alt="CX-Programmer">
+<img src="https://img.shields.io/badge/Factory_I%2FO-0b6e4f?style=for-the-badge" alt="Factory I/O">
 <img src="https://img.shields.io/badge/EcoStruxure_Machine_Expert-3dcd58?style=for-the-badge&logo=schneiderelectric&logoColor=white" alt="EcoStruxure Machine Expert">
 <img src="https://img.shields.io/badge/Siemens-009999?style=for-the-badge&logo=siemens&logoColor=white" alt="Siemens">
 
@@ -35,7 +36,7 @@ Saya mahasiswa **Teknik Informatika** yang suka menghubungkan dua dunia: **peran
 | 🌐 | **Fullstack Web Developer** | Aplikasi web dengan Laravel, PHP, MySQL, dan antarmuka Bootstrap |
 | 📡 | **IoT** | Perangkat terhubung, sensor, dan sistem monitoring |
 | 🏭 | **HMI SCADA dan Haiwell SCADA** | Antarmuka operator dan pemantauan proses industri |
-| 🤖 | **PLC dan otomasi industri** | CX-Programmer, Schneider EcoStruxure Machine Expert, dan Siemens |
+| 🤖 | **PLC dan otomasi industri** | CX-Programmer, Factory I/O, Schneider EcoStruxure Machine Expert, dan Siemens |
 | ⚡ | **AutoCAD Electrical** | Gambar kerja dan rangkaian kelistrikan |
 | 🔌 | **Network Engineer** | Perancangan dan pengelolaan jaringan |
 | 🚀 | **DevOps** | Otomatisasi pemasangan, rilis, dan lingkungan kerja |

@@ -1,73 +1,91 @@
-<!-- 🔥 Banner Header -->
-![Banner](https://github.com/aldiaulia77/aldiaulia77/blob/main/aldis.png)
+<div align="center">
 
-<h1 align="center">Hi 👋, I'm Aldi Aulia Ramadhani</h1>
-<h3 align="center">A passionate Web & Python Developer</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f44,100:1d3f7c&height=200&section=header&text=Aldi%20Aulia%20Ramadhani&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Mahasiswa%20Teknik%20Informatika&descAlignY=60&descSize=18" alt="Banner" width="100%">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aldiaulia77&label=Profile%20views&color=0e75b6&style=flat" alt="aldiaulia77" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=F2A900&center=true&vCenter=true&width=620&lines=Fullstack+Web+Developer;IoT%2C+HMI+SCADA+%26+PLC;Network+Engineer+%7C+DevOps+%7C+SysAdmin;Membangun+sistem+dari+kode+sampai+perangkat+keras" alt="Peran">
 
----
+<br><br>
 
-- 🔭 I’m currently working on: **Various Web and Python Projects**
-- 🌱 I’m currently learning: **Full-Stack Web Development & Python Automation**
-- 💬 Ask me about: **Web Development, Python Scripting, UI/UX Design**
-- 📫 Reach me at: **aldiramadhani074@gmail.com**
-- 📄 More about me on [LinkedIn](https://www.linkedin.com/in/aldi-aulia-ramadhani-904b15347)
+<img src="https://img.shields.io/badge/Fullstack_Web_Developer-0b1f44?style=for-the-badge&logo=laravel&logoColor=white" alt="Fullstack Web Developer">
+<img src="https://img.shields.io/badge/IoT-1d3f7c?style=for-the-badge&logo=arduino&logoColor=white" alt="IoT">
+<img src="https://img.shields.io/badge/HMI_SCADA-2457c5?style=for-the-badge" alt="HMI SCADA">
+<img src="https://img.shields.io/badge/Haiwell_SCADA-0f8a7e?style=for-the-badge" alt="Haiwell SCADA">
+<br>
+<img src="https://img.shields.io/badge/AutoCAD_Electrical-c77700?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD Electrical">
+<img src="https://img.shields.io/badge/Network_Engineer-7a4fd0?style=for-the-badge&logo=cisco&logoColor=white" alt="Network Engineer">
+<img src="https://img.shields.io/badge/DevOps-1f8f4e?style=for-the-badge&logo=githubactions&logoColor=white" alt="DevOps">
+<img src="https://img.shields.io/badge/SysAdministrator-5b6b85?style=for-the-badge&logo=linux&logoColor=white" alt="SysAdministrator">
+<br>
+<img src="https://img.shields.io/badge/CX--Programmer-d4002a?style=for-the-badge" alt="CX-Programmer">
+<img src="https://img.shields.io/badge/EcoStruxure_Machine_Expert-3dcd58?style=for-the-badge&logo=schneiderelectric&logoColor=white" alt="EcoStruxure Machine Expert">
+<img src="https://img.shields.io/badge/Siemens-009999?style=for-the-badge&logo=siemens&logoColor=white" alt="Siemens">
 
----
-
-### 🛠️ Tech Stack:
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,flask,bootstrap,tailwind,git,github,vscode" />
-</p>
-
----
-
-### 📊 GitHub Stats:
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=aldiaulia77&show_icons=true&theme=tokyonight" alt="Aldi's GitHub stats" />
-  <img src="https://streak-stats.demolab.com/?user=aldiaulia77&theme=tokyonight" alt="Aldi's GitHub streak" />
-</p>
+</div>
 
 ---
 
-### 🧠 GitHub Summary Cards:
-<p align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aldiaulia77&theme=dark" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aldiaulia77&theme=dark" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=aldiaulia77&theme=dark" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=aldiaulia77&theme=dark" />
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aldiaulia77&theme=dark&utcOffset=+7" />
-</p>
+## 👨‍💻 Tentang saya
 
----
+Saya mahasiswa **Teknik Informatika** yang suka menghubungkan dua dunia: **perangkat lunak** (aplikasi web fullstack) dan **perangkat keras dan industri** (IoT, SCADA, kelistrikan, dan jaringan). Saya senang membuat sistem yang benar-benar berjalan dan bisa dipakai.
 
-### 🏆 GitHub Trophy Wall:
-<p align="left">
-  <img src="https://github-profile-trophy.vercel.app/?username=aldiaulia77&theme=darkhub&no-bg=true&margin-w=15" />
-</p>
+## 🧭 Bidang yang saya tekuni
 
----
+| | Bidang | Fokus |
+|:-:|---|---|
+| 🌐 | **Fullstack Web Developer** | Aplikasi web dengan Laravel, PHP, MySQL, dan antarmuka Bootstrap |
+| 📡 | **IoT** | Perangkat terhubung, sensor, dan sistem monitoring |
+| 🏭 | **HMI SCADA dan Haiwell SCADA** | Antarmuka operator dan pemantauan proses industri |
+| 🤖 | **PLC dan otomasi industri** | CX-Programmer, Schneider EcoStruxure Machine Expert, dan Siemens |
+| ⚡ | **AutoCAD Electrical** | Gambar kerja dan rangkaian kelistrikan |
+| 🔌 | **Network Engineer** | Perancangan dan pengelolaan jaringan |
+| 🚀 | **DevOps** | Otomatisasi pemasangan, rilis, dan lingkungan kerja |
+| 🖥️ | **SysAdministrator** | Pengelolaan server dan sistem |
 
-### 🐍 GitHub Contribution Snake
-![snake gif](https://github.com/aldiaulia77/aldiaulia77/blob/output/github-contribution-grid-snake.svg)
+## 🛠️ Teknologi
 
----
+<div align="center">
 
-### ⚡ Recent GitHub Activity
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel">
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap">
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
 
----
+</div>
 
-### 🌐 Connect With Me:
-<p align="left">
-  <a href="https://www.linkedin.com/in/aldi-aulia-ramadhani-904b15347" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:aldiramadhani074@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+## 📌 Proyek unggulan
+
+<div align="center">
+
+<a href="https://github.com/aldiaulia77/gudang">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aldiaulia77&repo=gudang&hide_border=true&bg_color=0b1f44&title_color=f2a900&text_color=ffffff&icon_color=f2a900" alt="Repo GUDANG">
+</a>
+
+</div>
+
+**GUDANG** adalah Sistem Informasi Manajemen Gudang berbasis Laravel 12 dan MySQL. Fiturnya: stok otomatis, tiga level pengguna, persetujuan barang keluar, laporan PDF dan Excel, serta analisis stok (FIFO, Reorder Point, Moving Average).
+
+## 📊 Statistik GitHub
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=aldiaulia77&show_icons=true&hide_border=true&bg_color=0b1f44&title_color=f2a900&text_color=ffffff&icon_color=f2a900" alt="Statistik GitHub">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aldiaulia77&layout=compact&hide_border=true&bg_color=0b1f44&title_color=f2a900&text_color=ffffff" alt="Bahasa teratas">
+
+<img src="https://streak-stats.demolab.com?user=aldiaulia77&hide_border=true&background=0b1f44&ring=f2a900&fire=f2a900&currStreakLabel=ffffff&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=cccccc&stroke=ffffff33" alt="Streak GitHub">
+
+</div>
+
+## 📫 Terhubung dengan saya
+
+<div align="center">
+
+<a href="https://github.com/aldiaulia77"><img src="https://img.shields.io/badge/GitHub-aldiaulia77-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d3f7c,100:0b1f44&height=90&section=footer" alt="Footer" width="100%">
+
+</div>

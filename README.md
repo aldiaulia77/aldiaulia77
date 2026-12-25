@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f44,100:1d3f7c&height=200&section=header&text=Aldi%20Aulia%20Ramadhani&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Mahasiswa%20Teknik%20Informatika&descAlignY=60&descSize=18" alt="Banner" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f44,100:1d3f7c&height=200&section=header&text=Aldi%20Aulia%20Ramadhani&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Mahasiswa%20Informatika&descAlignY=60&descSize=18" alt="Banner" width="100%">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=F2A900&center=true&vCenter=true&width=620&lines=Fullstack+Web+Developer;PLC%2C+Factory+I%2FO+%26+IoT;Membangun+sistem+dari+kode+sampai+perangkat+keras" alt="Peran">
 
@@ -27,7 +27,7 @@
 
 ## 👨‍💻 Tentang saya
 
-Saya mahasiswa **Teknik Informatika** yang suka menghubungkan dua dunia: **perangkat lunak** (aplikasi web fullstack) dan **perangkat keras dan industri** (IoT, SCADA, kelistrikan, dan jaringan). Saya senang membuat sistem yang benar-benar berjalan dan bisa dipakai.
+Saya mahasiswa Informatika dengan minat utama pada pengembangan aplikasi web fullstack serta sistem perangkat keras dan industri, meliputi IoT, SCADA, otomasi PLC, dan jaringan. Pengalaman saya mencakup pembangunan aplikasi berbasis Laravel dan MySQL, termasuk sistem manajemen gudang dan sistem administrasi TI, serta perancangan sistem monitoring berbasis sensor dan pengembangan simulasi kendali industri menggunakan CX-Programmer dan Factory I/O. Dalam setiap proyek, saya berfokus pada pembangunan sistem yang andal, fungsional, dan siap digunakan, dengan memperhatikan kemudahan pemeliharaan, keamanan, dan kebutuhan pengguna akhir. Saya terus mengembangkan kemampuan di bidang teknologi informasi dan otomasi industri agar dapat berkontribusi secara optimal dalam lingkungan kerja profesional.
 
 ## 🧭 Bidang yang saya tekuni
 
